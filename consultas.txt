@@ -1,0 +1,16 @@
+﻿perfil, seguidores
+"Bia", 3
+"Caio", 2
+"Duda", 2
+"Eva", 2
+"Ana", 0
+"Ivo", 0
+perfil, conexoes_em_comum, evidencias
+"Duda", 2, ["Bia", "Caio"]
+"Eva", 1, ["Caio"]
+caminho, passos
+(:Perfil {nome: "Ana", id: "ana"})-[:SEGUE]->(:Perfil {nome: "Caio", id: "caio"})-[:SEGUE]->(:Perfil {nome: "Eva", id: "eva"}), 2
+nodes, relationships
+[(:Perfil {name: "Perfil", indexes: [], constraints: ["Constraint( id=4, name='perfil_id', type='UNIQUENESS', schema=(:Perfil {id}), ownedIndex=3 )"]})], [[:SEGUE {name: "SEGUE"}]]
+perfis, conexoes
+6, 9
